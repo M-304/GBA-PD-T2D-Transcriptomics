@@ -1,0 +1,9 @@
+GeneSymbol,reason,evidence,reference,figure,source
+PTGS2,Inducible prostaglandin synthesis,Transcript response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2A,https://doi.org/10.1073/pnas.0508235103
+F3,Tissue factor connects inflammatory activation to coagulation,Transcript response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2A,https://doi.org/10.1073/pnas.0508235103
+CCL2,Monocyte recruitment chemokine,Transcript and released protein response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2A and 2B,https://doi.org/10.1073/pnas.0508235103
+CCL3,MIP-1α chemokine,Released protein response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2B,https://doi.org/10.1073/pnas.0508235103
+CCL4,MIP-1β chemokine,Released protein response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2B,https://doi.org/10.1073/pnas.0508235103
+IL1B,Proinflammatory cytokine,Released protein response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2B,https://doi.org/10.1073/pnas.0508235103
+CXCL8,Neutrophil-recruiting chemokine,Released protein response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2B,https://doi.org/10.1073/pnas.0508235103
+TNF,Proinflammatory cytokine,Released protein response after KLF2 overexpression in activated THP-1 cells,Das et al. 2006,2B,https://doi.org/10.1073/pnas.0508235103

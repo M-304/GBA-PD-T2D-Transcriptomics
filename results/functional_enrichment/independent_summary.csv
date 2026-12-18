@@ -1,0 +1,7 @@
+"comparison","collection","direction","DEGs","DEGs_annotated","universe","performed","note","significant","sets_tested","status"
+"T2D_GSE253502","GOBP","up",384,220,12073,TRUE,"",54,3539,"Significant terms"
+"T2D_GSE253502","GOBP","down",226,147,12073,TRUE,"",31,3539,"Significant terms"
+"T2D_GSE253502","GOBP","all",610,367,12073,TRUE,"",93,3539,"Significant terms"
+"T2D_GSE253502","REACTOME","up",384,165,7995,TRUE,"",55,897,"Significant terms"
+"T2D_GSE253502","REACTOME","down",226,100,7995,TRUE,"",4,897,"Significant terms"
+"T2D_GSE253502","REACTOME","all",610,265,7995,TRUE,"",26,897,"Significant terms"

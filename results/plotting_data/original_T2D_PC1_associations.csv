@@ -1,0 +1,4 @@
+analysis,PC,pct_var,variable,R2,p_value,n
+T2D_vs_Control,PC1,41.3,Condition,0.82,0.000313,10
+T2D_vs_Control,PC1,41.3,Neutrophil,0.846,0.000166,10
+T2D_vs_Control,PC1,41.3,Immediate_early_stress,0.872,7.78e-05,10

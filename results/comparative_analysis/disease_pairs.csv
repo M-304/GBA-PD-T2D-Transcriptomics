@@ -1,0 +1,4 @@
+x,y,x_label,y_label,fisher_universe,both,x_only,y_only,neither,concordant,discordant,conditional_OR,fisher_p,n_genomewide,spearman_rho,fisher_BH_3_pairs
+original_t2d,gba_pd,Original T2D vs Control,GBA-PD vs Control,15263,19,4478,27,10739,10,9,1.6875370853884077,0.10355738742093387,19917,-0.14320388678478171,0.10355738742093387
+original_t2d,independent_t2d,Original T2D vs Control,Independent T2D vs Control,18316,264,5286,324,12442,46,218,1.9178072970459632,4.5064471119449604e-14,23716,-0.2446186269773109,1.3519341335834883e-13
+independent_t2d,gba_pd,Independent T2D vs Control,GBA-PD vs Control,14765,5,401,40,14319,4,1,4.4625798215361066,0.007590343600626912,19791,0.08577342508315874,0.011385515400940368

@@ -1,0 +1,8 @@
+region,n
+original_t2d,6150
+gba_pd,25
+independent_t2d,342
+original_t2d+gba_pd,18
+original_t2d+independent_t2d,263
+gba_pd+independent_t2d,4
+original_t2d+gba_pd+independent_t2d,1

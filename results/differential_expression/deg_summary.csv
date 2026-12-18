@@ -1,0 +1,6 @@
+contrast,comparison,up,down,total,padj_below,abs_log2FC_at_least,genes_exported,valid_padj,source
+original_t2d,Original T2D vs Control,2441,3991,6432,0.05,0.585,25911,23830,results/differential_expression/original_t2d_deseq2.csv.gz
+gba_pd,GBA-PD vs Control,25,23,48,0.05,0.585,20411,15507,results/differential_expression/gba_pd_deseq2.csv.gz
+carrier_control,Carrier vs Control,0,1,1,0.05,0.585,20132,19939,results/differential_expression/carrier_control_deseq2.csv.gz
+carrier_pd,Carrier vs GBA-PD,10,50,60,0.05,0.585,20462,16397,results/differential_expression/carrier_pd_deseq2.csv.gz
+independent_t2d,Independent T2D vs Control,384,226,610,0.05,0.585,24754,18513,results/differential_expression/independent_t2d_deseq2.csv.gz

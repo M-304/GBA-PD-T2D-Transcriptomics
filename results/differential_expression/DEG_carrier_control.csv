@@ -1,0 +1,2 @@
+GeneId,GeneSymbol,baseMean,log2FoldChange,lfcSE,stat,pvalue,padj,contrast,comparison,call
+5743,PTGS2,269.374375890383,-1.53144081856723,0.299448361884732,-5.11420669970715,3.15062212001302e-07,0.00628202544509396,carrier_control,Carrier vs Control,Down

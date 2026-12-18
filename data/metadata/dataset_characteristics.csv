@@ -1,0 +1,4 @@
+GEO,Cohort,Material,Library and sequencer,GEO n,Analyzed n,Control,T2D,Carrier,GBA-PD
+GSE156061,Original T2D,CD14+ monocytes,"ScriptSeq, HiSeq 2500",10,10,5,5,0,0
+GSE184956,GBA study,Monocyte-derived macrophages,"SMART-Seq v4, HiSeq 1500",13,13,4,0,4,5
+GSE253502,Independent T2D,CD14+ monocytes,"TruSeq Stranded mRNA, HiSeq 2500",44,43,22,21,0,0

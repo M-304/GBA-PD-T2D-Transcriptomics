@@ -1,0 +1,2 @@
+GeneId,GeneSymbol,log2FoldChange,padj,comparison,n_LOO,LOO_n_padj05,LOO_min_LFC,LOO_max_LFC,LOO_sign_consistent,sex_adj_LFC,sex_adj_padj,robust_flag
+10365,KLF2,-1.45600608592844,0.0116374381091196,PD_vs_Control,9,6,-1.67183603901766,-1.21034189558585,TRUE,-1.46076757199367,0.000340158721508419,direction stable; significance sample-dependent
